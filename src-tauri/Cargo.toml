@@ -1,0 +1,21 @@
+[package]
+name = "ppt-manager"
+version = "0.1.0"
+description = "Image-based PDF editing canvas app"
+authors = ["you"]
+license = ""
+repository = ""
+edition = "2021"
+rust-version = "1.77"
+
+[lib]
+name = "ppt_manager_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2.0.1", features = [] }
+
+[dependencies]
+tauri = { version = "2.0.1", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
